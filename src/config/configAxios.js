@@ -5,8 +5,8 @@ const instance = axios.create({
 });
 
 // Alter defaults after instance has been created
-instance.defaults.headers.common["Authorization"] =
-  "Basic YnVpcXVhbmdjaHVuZ0BnbWFpbC5jb206YnVpcXVhbmdjaHVuZw==";
+// instance.defaults.headers.common["Authorization"] =
+// "Basic YnVpcXVhbmdjaHVuZ0BnbWFpbC5jb206YnVpcXVhbmdjaHVuZw==";
 
 //   Basic YnVpcXVhbmdjaHVuZ0BnbWFpbC5jb206YnVpcXVhbmdjaHVuZw==
 // Add a request interceptor
