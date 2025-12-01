@@ -1,0 +1,65 @@
+/* Background gradient và căn giữa */
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Box login */
+.login-box {
+  background: rgba(255, 255, 255, 0.95);
+  width: 400px;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.login-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Tiêu đề đẹp hơn */
+.login-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #2575fc;
+}
+
+/* Input focus hiệu ứng */
+.custom-input:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 8px rgba(37, 117, 252, 0.5);
+}
+
+/* Hover button */
+.btn-hover {
+  transition: all 0.2s;
+}
+.btn-hover:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Nút Facebook */
+.btn-facebook {
+  background-color: #1877f2;
+  color: white;
+  border: none;
+}
+
+/* Nút Google */
+.btn-google {
+  background-color: #db4437;
+  color: white;
+  border: none;
+}
+
+/* Breadcrumb đẹp */
+.breadcrumb a {
+  text-decoration: none;
+  color: #2575fc;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
