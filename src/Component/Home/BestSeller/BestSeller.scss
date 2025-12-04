@@ -1,0 +1,15 @@
+
+.slider-best-seller {
+.slick-next,.slick-prev{
+    display:none !important;
+}
+
+ .slick-list {
+  margin: 0 -10px; /* kéo sát mép trái/phải */
+}
+
+ .slick-slide {
+  padding: 0 10px; /* tạo khoảng cách giữa các slide */
+}
+
+}

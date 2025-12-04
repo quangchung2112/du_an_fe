@@ -1,5 +1,4 @@
 import React from "react";
-import { PaginationItem, PaginationLink } from "reactstrap";
 import RenderPage from "./RenderPage";
 
 const Pagination = ({ searchParams, setSearchParams, totalPage }) => {

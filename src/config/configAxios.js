@@ -1,7 +1,7 @@
 // Set config defaults when creating the instance
 import axios from "axios";
 const instance = axios.create({
-  baseURL: "http://localhost:8080/api",
+  baseURL: "http://localhost:8080",
 });
 
 // Alter defaults after instance has been created
@@ -28,7 +28,7 @@ instance.interceptors.response.use(
     // Any status code that lie within the range of 2xx cause this function to trigger
     // Do something with response data
 
-    return response;
+    return response.data;
   },
   function onRejected(error) {
     // Any status codes that falls outside the range of 2xx cause this function to trigger

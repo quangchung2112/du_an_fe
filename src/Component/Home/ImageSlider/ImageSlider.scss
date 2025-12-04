@@ -1,0 +1,33 @@
+/* .slick-prev{
+    left: 0px !important;
+    background-color: red !important;
+}
+
+.slick-next{
+    right: 0px !important;
+    background-color: red !important;
+} */
+
+.slick-prev,
+.slick-next {
+  position: absolute;
+  top: 50%; 
+   transform: translateY(-50%);
+  z-index: 2;
+   width: 40px;
+  height: 40px; 
+}
+
+.slick-prev {
+  left: 20px;
+}
+
+.slick-next {
+  right: 20px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: black;
+  font-size: 30px;
+}

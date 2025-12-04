@@ -1,0 +1,124 @@
+// .product-detail-container {
+//   border-top: 1px solid #ddd;
+//   padding-top: 20px;
+// }
+
+// .pd-gallery {
+//   display: flex;
+//   gap: 15px;
+// }
+
+// /* Cột ảnh nhỏ */
+// .pd-thumb-list {
+//   display: flex;
+//   flex-direction: column;
+//   width: 90px;
+//   max-height: 550px;
+//   overflow-y: auto;
+//   gap: 10px;
+// }
+
+// .pd-thumb {
+//   width: 90px;
+//   height: 120px;
+//   object-fit: cover;
+//   border-radius: 4px;
+//   cursor: pointer;
+//   border: 2px solid transparent;
+// }
+
+// .pd-thumb:hover,
+// .pd-thumb.active {
+//   border: 2px solid #f1c40f; /* màu vàng YODY */
+// }
+
+// /* Ảnh lớn */
+// .pd-main-img {
+//   flex: 1;
+// }
+
+// .pd-main-img img {
+//   width: 100%;
+//   max-height: 550px;
+//   object-fit: cover;
+//   border-radius: 8px;
+// }
+
+.product-detail-container{
+  
+.slick-slide img{
+    width: 528px;
+    height: 704px;
+    object-fit: cover;
+}
+.pd-thumb{
+    width: 100%;
+}
+.pd-thumb.active {
+  border: 2px solid #f1c40f;
+  width: 100%;
+ }
+/* INFO */
+.pd-info {
+  padding-left: 40px;
+}
+
+.pd-name {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.pd-price {
+  font-size: 24px;
+  font-weight: 600;
+  color: #e53935;
+}
+
+/* COLOR */
+.pd-color,
+.pd-size {
+  margin: 15px 0;
+}
+
+.pd-color-btn,
+.pd-size-btn {
+  padding: 7px 18px;
+  border: 1px solid #ccc;
+  background: white;
+  margin-right: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.pd-color-btn.sel,
+.pd-size-btn.sel {
+  border-color: #f1c40f;
+  background: #fffbe6;
+}
+
+/* QTY */
+.pd-qty input {
+  width: 70px;
+  padding: 5px;
+  margin-left: 10px;
+}
+
+/* BUTTON ADD */
+.pd-add-cart {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #ff9900;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.pd-desc {
+  margin-top: 30px;
+}
+
+
+}

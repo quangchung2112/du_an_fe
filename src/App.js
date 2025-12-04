@@ -4,7 +4,7 @@ import "@fortawesome/fontawesome-free/css/all.min.css";
 
 import { routes } from "./routes/routes";
 function App() {
-  return <div className="App">{routes}</div>;
+  return <div>{routes}</div>;
 }
 
 export default App;
